@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>화성 발안·향남 단기 원룸 비교</title>
+<meta name="description" content="2027년 1~3월 3개월 단기 거주 후보 원룸 3곳 비교 — 월세·관리비·층수·옵션·주의사항">
+<style>
+  :root{
+    --bg:#f4f6f8; --card:#ffffff; --ink:#161b22; --muted:#5c6673; --line:#e3e8ee;
+    --accent:#1f6feb; --ok:#0f7b3f; --ok-bg:#e6f5ec; --warn:#8a5a00; --warn-bg:#fff4dc;
+    --no:#a11b1b; --no-bg:#fdeaea; --brand:#14213d; --radius:14px;
+  }
+  *{box-sizing:border-box; -webkit-text-size-adjust:100%;}
+  html,body{margin:0; padding:0;}
+  body{
+    background:var(--bg); color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",system-ui,sans-serif;
+    font-size:16px; line-height:1.55; padding-bottom:40px;
+  }
+  a{color:var(--accent); text-decoration:none;}
+  .wrap{max-width:720px; margin:0 auto; padding:0 14px;}
+  header.top{
+    background:linear-gradient(160deg,#14213d,#1f3b6e);
+    color:#fff; padding:22px 0 20px; border-radius:0 0 20px 20px;
+    box-shadow:0 4px 16px rgba(20,33,61,.18); margin-bottom:16px;
+  }
+  header.top h1{font-size:1.42rem; line-height:1.3; margin:0 0 6px; letter-spacing:-.02em;}
+  header.top p{margin:0; color:#c9d6ea; font-size:.9rem;}
+  .kpis{display:flex; gap:8px; margin-top:14px; flex-wrap:wrap;}
+  .kpi{background:rgba(255,255,255,.12); border:1px solid rgba(255,255,255,.22);
+       border-radius:10px; padding:7px 10px; font-size:.8rem; color:#eaf1ff;}
+  .kpi b{display:block; font-size:1.02rem; color:#fff;}
+  section.block{margin:0 0 18px;}
+  h2.sec{font-size:1.02rem; margin:22px 4px 10px; letter-spacing:-.01em;}
+  h2.sec span{color:var(--muted); font-weight:500; font-size:.82rem; margin-left:6px;}
+  /* summary table */
+  .summary{background:var(--card); border:1px solid var(--line); border-radius:var(--radius); overflow:hidden;}
+  .srow{display:grid; grid-template-columns:26px 1fr 74px; gap:8px; align-items:center;
+        padding:11px 12px; border-top:1px solid var(--line); font-size:.88rem;}
+  .srow:first-child{border-top:0; background:#f8fafc; color:var(--muted); font-size:.78rem;}
+  .srow .r{font-weight:700; color:var(--brand); text-align:center;}
+  .srow .a{min-width:0;}
+  .srow .a b{display:block; white-space:nowrap; overflow:hidden; text-overflow:ellipsis;}
+  .srow .a em{font-style:normal; color:var(--muted); font-size:.76rem;}
+  .srow .p{text-align:right; font-weight:700; white-space:nowrap;}
+  /* cards */
+  .card{background:var(--card); border:1px solid var(--line); border-radius:var(--radius);
+        padding:15px 15px 13px; margin-bottom:14px; box-shadow:0 1px 3px rgba(16,24,40,.05);}
+  .card .head{display:flex; align-items:center; gap:8px; margin-bottom:2px; flex-wrap:wrap;}
+  .rankbadge{background:var(--brand); color:#fff; font-size:.74rem; font-weight:700;
+             border-radius:6px; padding:2px 7px;}
+  .card h3{margin:6px 0 2px; font-size:1.16rem; letter-spacing:-.02em;}
+  .card .addr{margin:0 0 10px; color:var(--muted); font-size:.83rem; line-height:1.45;}
+  .money{display:flex; align-items:baseline; gap:8px; flex-wrap:wrap;
+         background:#f7f9fc; border:1px solid var(--line); border-radius:10px; padding:9px 11px; margin-bottom:10px;}
+  .money .big{font-size:1.3rem; font-weight:800; color:var(--brand); letter-spacing:-.02em;}
+  .money .m{font-size:.84rem; color:var(--muted);}
+  .badges{display:flex; flex-wrap:wrap; gap:6px; margin-bottom:10px;}
+  .bg{font-size:.78rem; border-radius:999px; padding:3px 9px; border:1px solid var(--line);
+      background:#f8fafc; color:#33404f; white-space:nowrap;}
+  .bg.y{background:var(--ok-bg); border-color:#bfe3cd; color:var(--ok); font-weight:600;}
+  .bg.n{background:var(--no-bg); border-color:#f3c9c9; color:var(--no); font-weight:600;}
+  .bg.w{background:var(--warn-bg); border-color:#f0dcae; color:var(--warn); font-weight:600;}
+  .photos{display:grid; grid-template-columns:1fr 1fr; gap:8px; margin-bottom:10px; align-items:start;}
+  .photos.one{grid-template-columns:1fr;}
+  .photos figure{margin:0; border-radius:10px; overflow:hidden; background:#eef1f5;}
+  .photos img{display:block; width:100%; height:auto; background:#eef1f5;}
+  .photos figcaption{font-size:.72rem; color:var(--muted); padding:4px 6px 5px; text-align:center; background:#fbfcfd;}
+  .nophoto{display:flex; align-items:center; justify-content:center; min-height:88px;
+           background:#f4f6f9; border:1px dashed #cfd7e2; border-radius:10px;
+           color:var(--muted); font-size:.8rem; text-align:center; padding:12px; margin-bottom:10px;}
+  .note{font-size:.85rem; border-radius:10px; padding:9px 11px; margin:0 0 8px; line-height:1.5;}
+  .note.warn{background:var(--warn-bg); border-left:3px solid #e0a800; color:#5c4200;}
+  .note.info{background:#eef4ff; border-left:3px solid #7aa7f0; color:#1c3357;}
+  .kv{display:grid; grid-template-columns:74px 1fr; gap:4px 10px; font-size:.85rem; margin:0 0 10px;}
+  .kv dt{color:var(--muted);}
+  .kv dd{margin:0;}
+  .actions{display:grid; grid-template-columns:1fr 1fr; gap:8px; margin-top:2px;}
+  .actions .full{grid-column:1 / -1;}
+  .btn{display:flex; align-items:center; justify-content:center; gap:6px;
+       min-height:46px; border-radius:10px; border:1px solid var(--line);
+       background:#fff; color:var(--ink); font-size:.9rem; font-weight:600; text-align:center; padding:0 8px;}
+  .btn:active{transform:scale(.99);}
+  .btn.map{background:#eff8ee; border-color:#c8e6c0; color:#1c6b2a;}
+  .btn.list{background:#eef4ff; border-color:#c9dbff; color:#1a4fa0;}
+  .btn.call{background:#14213d; border-color:#14213d; color:#fff;}
+  .btn.call2{background:#fff; border-color:#14213d; color:#14213d;}
+  .check{background:var(--card); border:1px solid var(--line); border-radius:var(--radius); padding:14px 16px;}
+  .check ol{margin:0; padding-left:20px; font-size:.88rem;}
+  .check li{margin:0 0 7px;}
+  .check li:last-child{margin-bottom:0;}
+  footer{color:var(--muted); font-size:.76rem; line-height:1.6; margin:20px 4px 0;}
+  footer p{margin:0 0 6px;}
+  .pill-legend{display:flex; gap:6px; flex-wrap:wrap; margin:0 4px 10px;}
+  @media (max-width:360px){
+    .actions{grid-template-columns:1fr;}
+    .srow{grid-template-columns:24px 1fr 68px;}
+  }
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <h1>화성 발안·향남 단기 원룸 비교</h1>
+    <p>2027년 1~4월 · 3개월 단기 거주 후보 · 2026.12.17 정리</p>
+    <div class="kpis">
+      <div class="kpi"><b>3곳</b>비교 후보</div>
+      <div class="kpi"><b>40~50만</b>월 실부담(관리비 포함)</div>
+      <div class="kpi"><b>11~12분</b>발안 사업단지까지 차</div>
+    </div>
+  </div>
+</header>
+
+<div class="wrap">
+
+  <div class="pill-legend">
+    <span class="bg y">단기·필수옵션 충족</span>
+    <span class="bg w">협의 필요</span>
+    <span class="bg n">옵션 빠짐</span>
+  </div>
+
+  <section class="block">
+    <h2 class="sec">한눈에 비교<span>월 실부담 = 월세 + 관리비</span></h2>
+    <div class="summary">
+      <div class="srow"><span></span><span>매물</span><span class="p" style="text-align:right">월 실부담</span></div>
+      <div class="srow">
+        <span class="r">1</span>
+        <span class="a"><b>향남읍 상신리 1245-6</b><em>1층/3층 · 29.75㎡ · TV O · 3개월 명시</em></span>
+        <span class="p">50만</span>
+      </div>
+      <div class="srow">
+        <span class="r">2</span>
+        <span class="a"><b>향남읍 상신리 399-41</b><em>3층/3층 · 20.52㎡ · TV O · 신축 2022</em></span>
+        <span class="p">45만</span>
+      </div>
+      <div class="srow">
+        <span class="r">3</span>
+        <span class="a"><b>서해로535번길 12-11</b><em>1층/1층 · 23.2㎡ · TV X · 직거래</em></span>
+        <span class="p">40만 안팎</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- 1순위 -->
+  <section class="block">
+    <article class="card" id="a">
+      <div class="head">
+        <span class="rankbadge">1순위</span>
+        <span class="bg y">3개월 명시</span>
+        <span class="bg y">세탁기·냉장고·TV</span>
+        <span class="bg y">주차</span>
+      </div>
+      <h3>상신리 1245-6</h3>
+      <p class="addr">화성시 향남읍 상신리 1245-6 · 원룸(분리형) 29.75㎡(9평) · 2018.08 준공 · 동향 · 개별난방</p>
+
+      <div class="money">
+        <span class="big">월 50만</span>
+        <span class="m">월세 41 + 관리비 9(정액)</span>
+        <span class="m">· 보증금 500</span>
+      </div>
+
+      <div class="badges">
+        <span class="bg">1층 / 지상 3층</span>
+        <span class="bg y">단기 3개월(이상 협의)</span>
+        <span class="bg">즉시 입주</span>
+        <span class="bg">건물 주차 5대</span>
+        <span class="bg">에어컨</span>
+        <span class="bg">베란다</span>
+        <span class="bg">CCTV·현관보안</span>
+      </div>
+
+      <div class="photos">
+        <figure>
+          <img src="images/1245-6_room.png" alt="상신리 1245-6 실내" loading="lazy">
+          <figcaption>실내 · TV·에어컨</figcaption>
+        </figure>
+        <figure>
+          <img src="images/1245-6_bath.png" alt="상신리 1245-6 욕실" loading="lazy">
+          <figcaption>욕실</figcaption>
+        </figure>
+      </div>
+
+      <div class="note warn">
+        <b>계약 전 확인</b> — 매물 설명에 <b>위반건축물</b>(세대 가구 수 증설) 표기가 있어요.
+        전입신고·확정일자·전세보증보험 가입이 막힐 수 있으니 중개소에 먼저 물어보세요.
+      </div>
+      <dl class="kv">
+        <dt>단기 조건</dt><dd>“단기임대 3개월(이상 협의가능)” 표기 — 이 일대에서 3개월이 명시된 중개 매물</dd>
+        <dt>교통</dt><dd>버스정류장 83m(10·26번), 중심상가·롯데시네마 차 10분 내외</dd>
+        <dt>발안 사업단지</dt><dd>차 12분 · 5.9km</dd>
+        <dt>중개소</dt><dd>명당부동산공인중개사사무소 · 031-352-5999</dd>
+      </dl>
+
+      <div class="actions">
+        <a class="btn map" href="https://map.naver.com/p/search/%ED%96%A5%EB%82%A8%EC%9D%8D%20%EC%83%81%EC%8B%A0%EB%A6%AC%201245-6" target="_blank" rel="noopener">📍 네이버 지도</a>
+        <a class="btn list" href="https://www.dabangapp.com/room/6b1657cf5a03971c45986c25" target="_blank" rel="noopener">📄 매물 원문</a>
+        <a class="btn call full" href="tel:0313525999">📞 명당부동산에 전화 (031-352-5999)</a>
+      </div>
+    </article>
+  </section>
+
+  <!-- 2순위 -->
+  <section class="block">
+    <article class="card" id="b">
+      <div class="head">
+        <span class="rankbadge">2순위</span>
+        <span class="bg w">3개월 협의 필요</span>
+        <span class="bg y">세탁기·냉장고·TV</span>
+        <span class="bg y">주차 11대</span>
+      </div>
+      <h3>상신리 399-41</h3>
+      <p class="addr">화성시 향남읍 상신리 399-41 · 단독/다가구 20.52㎡ · 2022.11 준공(신축 5년차) · 남향 · 분리형</p>
+
+      <div class="money">
+        <span class="big">월 45만</span>
+        <span class="m">월세 40 + 관리비 5</span>
+        <span class="m">· 보증금 500</span>
+      </div>
+
+      <div class="badges">
+        <span class="bg">3층 / 지상 3층</span>
+        <span class="bg w">단기 매물 0건 → 협의</span>
+        <span class="bg y">위반건축물 없음</span>
+        <span class="bg">인터넷·유선 포함</span>
+        <span class="bg">붙박이장</span>
+        <span class="bg">인덕션</span>
+        <span class="bg">방범창</span>
+      </div>
+
+      <div class="nophoto">등록된 사진이 없는 매물입니다<br>“매물 원문”에서 사진과 상세를 확인하세요</div>
+
+      <div class="note info">
+        <b>가성비·신축</b> — 3개월 단기 표기는 없지만 입주 협의가 가능한 매물(2026.09.27 협의가능).
+        같은 동네 1순위보다 월 5만 저렴하고 위반건축물 이슈가 없어, <b>“3개월만 계약 가능한가” 한 통화로 판가름</b>나는 후보입니다.
+      </div>
+      <dl class="kv">
+        <dt>단기 조건</dt><dd>단기 매물 등록 0건 — 중개소 협의 사항</dd>
+        <dt>중개보수</dt><dd>최대 16.5만(0.5%) 수준</dd>
+        <dt>발안 사업단지</dt><dd>차 12분 · 5.9km</dd>
+        <dt>중개소</dt><dd>미래부동산중개 · 031-366-4411</dd>
+      </dl>
+
+      <div class="actions">
+        <a class="btn map" href="https://map.naver.com/p/search/%ED%96%A5%EB%82%A8%EC%9D%8D%20%EC%83%81%EC%8B%A0%EB%A6%AC%20399-41" target="_blank" rel="noopener">📍 네이버 지도</a>
+        <a class="btn list" href="https://m.land.naver.com/article/info/2668490563" target="_blank" rel="noopener">📄 매물 원문</a>
+        <a class="btn call full" href="tel:0313664411">📞 미래부동산에 전화 (031-366-4411)</a>
+      </div>
+    </article>
+  </section>
+
+  <!-- 3순위 -->
+  <section class="block">
+    <article class="card" id="c">
+      <div class="head">
+        <span class="rankbadge">3순위</span>
+        <span class="bg y">단기 가능 표기</span>
+        <span class="bg n">TV 없음</span>
+        <span class="bg y">중개보수 0원</span>
+      </div>
+      <h3>서해로535번길 12-11</h3>
+      <p class="addr">화성시 향남읍 서해로535번길 12-11 · 단독주택 23.2㎡(7평) · 1층/1층 · 동향 · 집주인 직거래</p>
+
+      <div class="money">
+        <span class="big">월 40만 안팎</span>
+        <span class="m">월세 35 + 관리비 별도(금액 미확인)</span>
+        <span class="m">· 보증금 300</span>
+      </div>
+
+      <div class="badges">
+        <span class="bg">1층 / 1층</span>
+        <span class="bg y">“단기임대도 가능합니다”</span>
+        <span class="bg n">TV 없음</span>
+        <span class="bg">세탁기·냉장고·에어컨</span>
+        <span class="bg">가스레인지·침대</span>
+        <span class="bg">주차 가능</span>
+        <span class="bg n">반려동물 불가</span>
+      </div>
+
+      <div class="nophoto">등록된 사진이 없는 매물입니다<br>“매물 원문”에서 사진과 상세를 확인하세요</div>
+
+      <div class="note warn">
+        <b>가장 싸지만 조건 하나 빠짐</b> — TV가 없어 중고 10~15만원을 더하면 총비용은 여전히 가장 낮습니다.
+        다만 <b>관리비 액수가 공개되지 않아</b> 실제 월 부담은 확인이 필요하고, 당근 채팅으로만 문의할 수 있습니다.
+      </div>
+      <dl class="kv">
+        <dt>단기 조건</dt><dd>매물 설명에 “혼자살기좋아요 단기임대도 가능합니다”</dd>
+        <dt>발안 사업단지</dt><dd>차 11분 · 5.6km (후보 중 가장 가까움)</dd>
+        <dt>거래</dt><dd>집주인 직거래 — 중개보수 0원</dd>
+      </dl>
+
+      <div class="actions">
+        <a class="btn map" href="https://map.naver.com/p/search/%ED%96%A5%EB%82%A8%EC%9D%8D%20%EC%84%9C%ED%95%B4%EB%A1%9C535%EB%B2%88%EA%B8%B8%2012-11" target="_blank" rel="noopener">📍 네이버 지도</a>
+        <a class="btn list" href="https://realty.daangn.com/articles/5263087" target="_blank" rel="noopener">💬 당근 매물·채팅</a>
+      </div>
+    </article>
+  </section>
+
+  <!-- 참고 후보 -->
+  <section class="block">
+    <h2 class="sec">참고 후보<span>1순위와 같은 중개소 — 한 통화로 비교</span></h2>
+    <article class="card" id="d">
+      <div class="head">
+        <span class="rankbadge" style="background:#5c6673">참고</span>
+        <span class="bg w">3개월 협의 필요</span>
+        <span class="bg">26.44㎡ · 고층/3층</span>
+      </div>
+      <h3>상신리 1244-8</h3>
+      <p class="addr">화성시 향남읍 상신리 1244-8 · 원룸(분리형) 26.44㎡ · 2018.12 준공 · 서향 · 엘리베이터 없음</p>
+
+      <div class="money">
+        <span class="big">월 53만</span>
+        <span class="m">월세 44 + 관리비 9(정액)</span>
+        <span class="m">· 보증금 500</span>
+      </div>
+
+      <div class="badges">
+        <span class="bg">고층 / 지상 3층</span>
+        <span class="bg w">단기 표기 없음 → 협의</span>
+        <span class="bg y">위반건축물 없음</span>
+        <span class="bg">세탁기·냉장고·TV</span>
+        <span class="bg">주차 5대</span>
+      </div>
+
+      <div class="photos">
+        <figure>
+          <img src="images/1244-8_room.png" alt="상신리 1244-8 실내" loading="lazy">
+          <figcaption>실내</figcaption>
+        </figure>
+        <figure>
+          <img src="images/1244-8_kitchen.png" alt="상신리 1244-8 주방" loading="lazy">
+          <figcaption>주방</figcaption>
+        </figure>
+      </div>
+
+      <div class="note info">
+        1순위(1245-6)와 <b>같은 중개소</b>라 전화 한 번으로 두 곳을 같이 볼 수 있습니다.
+        다만 월 실부담 53만으로 예산 상단(45~50만)을 넘습니다.
+      </div>
+
+      <div class="actions">
+        <a class="btn map" href="https://map.naver.com/p/search/%ED%96%A5%EB%82%A8%EC%9D%8D%20%EC%83%81%EC%8B%A0%EB%A6%AC%201244-8" target="_blank" rel="noopener">📍 네이버 지도</a>
+        <a class="btn list" href="https://m.land.naver.com/article/info/2668039121" target="_blank" rel="noopener">📄 매물 원문</a>
+      </div>
+    </article>
+  </section>
+
+  <section class="block">
+    <h2 class="sec">중개소에 물어볼 것</h2>
+    <div class="check">
+      <ol>
+        <li><b>3개월(1월 4일~3월 말) 계약 가능 여부</b> — 안 되면 최소 기간과 단기 할증(보통 월 3~10만)</li>
+        <li>보증금 500만원 조정 가능 여부(무보증·300만), 중개보수 별도 여부</li>
+        <li>관리비 포함 항목(인터넷·공용전기·수도)과 별도 부과 항목(전기·가스)</li>
+        <li><b>위반건축물 표기 매물(1순위)의 전입신고·확정일자·보증보험 가능 여부</b></li>
+        <li>주차 실제 배정 방식(세대당 1대인지, 대수 대비 충분한지)</li>
+        <li>세탁기·냉장고·TV 실물 설치 확인</li>
+        <li>계약서에 기간·보증금 반환·원상복구 조건 명시</li>
+      </ol>
+    </div>
+  </section>
+
+  <footer>
+    <p>출처: 다방 · 네이버부동산 · 당근부동산 매물 공개 정보 (2026.12.17 확인 기준).</p>
+    <p>매물은 수시로 나가고 조건이 바뀝니다. 계약 전 중개소에서 금액·옵션·단기 가능 여부를 다시 확인하세요.</p>
+    <p>이 페이지는 개인 매물 비교 정리이며 중개 행위가 아닙니다.</p>
+  </footer>
+</div>
+</body>
+</html>
